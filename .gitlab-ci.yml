@@ -32,6 +32,7 @@ build-backend:
   image: gradle:8-jdk21
   script:
     - cd backend
+    - chmod +x gradlew  
     - ./gradlew build -x test --no-daemon
   artifacts:
     paths:
@@ -45,7 +46,7 @@ build-backend:
 
 build-frontend:
   stage: build
-  image: node:18
+  image: node:22
   script:
     - cd frontend
     - npm ci
