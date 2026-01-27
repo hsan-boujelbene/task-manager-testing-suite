@@ -22,6 +22,7 @@ frontend/test-results/
 test-results/
 coverage/
 playwright-report/
+node_modules/
 
 # IDE
 .idea/
