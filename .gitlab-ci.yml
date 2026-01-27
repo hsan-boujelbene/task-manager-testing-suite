@@ -45,7 +45,7 @@ build-backend:
 
 build-frontend:
   stage: build
-  image: node:18
+  image: node:22
   script:
     - cd frontend
     - npm ci
