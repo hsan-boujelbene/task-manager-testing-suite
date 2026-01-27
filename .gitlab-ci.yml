@@ -71,6 +71,7 @@ backend-tests:
     - build-backend
   script:
     - cd backend
+    - chmod +x gradlew 
     - echo "Running backend unit and integration tests..."
     - ./gradlew test jacocoTestReport --no-daemon || EXIT_CODE=$?
     - echo "Tests completed with exit code ${EXIT_CODE:-0}"
