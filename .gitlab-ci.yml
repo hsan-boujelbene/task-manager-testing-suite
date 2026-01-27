@@ -33,7 +33,7 @@ build-backend:
   script:
     - cd backend
     - chmod +x gradlew  
-    - ./gradlew build -x test --no-daemon
+    - ./gradlew build  --no-daemon
   artifacts:
     paths:
       - backend/build/libs/*.jar
